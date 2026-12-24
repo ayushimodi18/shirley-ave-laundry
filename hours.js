@@ -1,14 +1,12 @@
-/* BUSINESS HOURS: until these are filled in, the site shows "Please call for hours".
-   To publish them, delete the two marked lines and put the real times between the quotes.
-   Use the form "8:30 AM - 7:00 PM", or "Closed". Keep the quotes and commas. */
-/* <- delete this line
+/* BUSINESS HOURS: edit the times between the quotes, then save.
+   Use the form "8:30 AM - 7:00 PM", or "Closed".
+   Keep the quotes and the comma at the end of each line. */
 window.BUSINESS_HOURS = {
-  Monday:    "",
-  Tuesday:   "",
-  Wednesday: "",
-  Thursday:  "",
-  Friday:    "",
-  Saturday:  "",
-  Sunday:    "",
+  Monday:    "Closed",
+  Tuesday:   "8:30 AM - 7:00 PM",
+  Wednesday: "8:30 AM - 7:00 PM",
+  Thursday:  "8:30 AM - 7:00 PM",
+  Friday:    "8:30 AM - 7:00 PM",
+  Saturday:  "8:30 AM - 7:00 PM",
+  Sunday:    "8:30 AM - 6:00 PM",
 };
-delete this line -> */

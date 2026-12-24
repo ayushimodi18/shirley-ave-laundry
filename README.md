@@ -15,6 +15,5 @@ and "Stack of folded t-shirts" (`laundry.jpg`).
 
 ## Before launch
 
-- Add the business hours in `hours.js`
 - Remove the `noindex` line in `index.html`
 - Replace the `github.io` address in `index.html` when a domain is chosen
