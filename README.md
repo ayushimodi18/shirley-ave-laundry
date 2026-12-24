@@ -8,10 +8,11 @@ A plain HTML, CSS and JavaScript site hosted on GitHub Pages. There is no build 
 
 Committing to `main` updates the live site, usually within a couple of minutes.
 
-Photos are CC0 (public domain) from rawpixel:
-[towels](https://www.rawpixel.com/image/5922052/bath-towels-free-public-domain-cc0-photo),
-[suit](https://www.rawpixel.com/image/5927023/free-suit-tie-public-domain-cc0-photo),
-and "Stack of folded t-shirts" (`laundry.jpg`).
+Photos are CC0 (public domain):
+[coin-op washer](https://commons.wikimedia.org/w/index.php?curid=127665415),
+[folded clothes](https://www.rawpixel.com/image/5958360/free-public-domain-cc0-photo),
+[suits](https://www.rawpixel.com/image/5912162/image-public-domain-blue-black).
+Fonts are Gloock and Figtree (SIL Open Font License), stored in `fonts/`.
 
 ## Before launch
 

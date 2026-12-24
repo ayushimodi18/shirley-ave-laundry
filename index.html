@@ -15,7 +15,8 @@
 <meta property="og:image" content="https://ayushimodi18.github.io/shirley-ave-laundry/images/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json" id="business-data">
 {
   "@context": "https://schema.org",
@@ -39,75 +40,97 @@
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap bar">
-    <a href="#home"><img src="images/logo.png" width="800" height="708" alt="Shirley Ave Laundry"></a>
-    <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16M4 15h11"/></svg></button>
-    <nav id="site-nav" aria-label="Main">
-      <a href="#home">Home</a>
-      <a href="#laundry">Laundry</a>
-      <a href="#dry-cleaning">Dry Cleaning</a>
+    <a href="#home"><img src="images/logo.png" width="800" height="708" alt="Shirley Ave Laundry, Revere, MA"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#pickup">Pickup</a>
       <a href="#hours">Hours</a>
     </nav>
+    <a class="call" href="tel:+17812862530">(781) 286-2530</a>
   </div>
 </header>
 
 <main id="main">
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">Your neighborhood laundromat</p>
-      <h1>The laundry you trust. <span>Now delivered.</span></h1>
-      <p class="lead">Professional laundry and dry cleaning, made even more convenient.</p>
-      <a class="button" href="https://tydii.io" target="_blank" rel="noopener">Find us on Tydii <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <p>Visit Tydii and select Shirley Ave Laundry.</p>
-    </div>
-  </section>
-  <div class="photo"><img src="images/towels.jpg" width="1024" height="682" alt="Clean, rolled towels"></div>
-
-  <section class="pad">
-    <div class="wrap">
-      <h2>Care for every garment.</h2>
-      <div class="cards">
-        <article class="card" id="laundry">
-          <img src="images/laundry.jpg" width="1024" height="683" alt="Stack of freshly folded shirts" loading="lazy">
-          <div>
-            <h3>Laundry</h3>
-            <p>Fresh, clean and neatly folded. Everyday laundry made simple.</p>
-            <ul><li>Coin-Op Laundry</li><li>Wash &amp; Fold</li><li>Pickup &amp; Drop-Off</li></ul>
-          </div>
-        </article>
-        <article class="card" id="dry-cleaning">
-          <img src="images/suit.jpg" width="1024" height="683" alt="Pressed navy suit jacket with shirt and tie" loading="lazy">
-          <div>
-            <h3>Dry Cleaning</h3>
-            <p>Professional care for your favorite and most delicate garments.</p>
-            <ul><li>Suits &amp; Dress Shirts</li><li>Dresses &amp; Formalwear</li><li>Coats &amp; Jackets</li></ul>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="pad delivery">
-    <div class="wrap">
-      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h2M9 18h6M19 18h2a1 1 0 0 0 1-1v-4l-3.5-4H14"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
-      <h2>Next time, skip the trip.</h2>
-      <p>Schedule laundry pickup and drop-off through Tydii.</p>
-      <a class="button" href="https://tydii.io" target="_blank" rel="noopener">Get started on Tydii</a>
-    </div>
-  </section>
-
-  <section class="pad" id="hours">
-    <div class="wrap">
-      <h2>Come visit us.</h2>
-      <div class="visit">
-        <div>
-          <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Hours of operation</h3>
-          <!-- Filled in from hours.js -->
-          <dl id="hours-list"><div><dt>Please call for hours</dt><dd>(781) 286-2530</dd></div></dl>
+      <div>
+        <h1>Wash day happens on Shirley Ave.</h1>
+        <p class="lead">Use our coin-op machines, leave a bag for wash and fold, or book a pickup and stay home.</p>
+        <div class="actions">
+          <a class="button" href="https://tydii.io" target="_blank" rel="noopener">Book a pickup on Tydii</a>
+          <a class="text-link" href="https://maps.apple/p/PV6MuL5k2j8~hu" target="_blank" rel="noopener">Get directions</a>
         </div>
-        <div id="location">
-          <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Location</h3>
-          <address>104 Shirley Ave<br>Revere, MA 02151<br><a class="tel" href="tel:+17812862530">(781) 286-2530</a></address>
-          <a class="outline" href="https://maps.apple/p/PV6MuL5k2j8~hu" target="_blank" rel="noopener">Get directions</a>
+        <p class="today" id="today" hidden></p>
+      </div>
+      <svg class="door" viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fafc"/><stop offset=".45" stop-color="#a9b8c4"/><stop offset=".6" stop-color="#e6edf2"/><stop offset="1" stop-color="#8398a8"/></linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fcbe8"/><stop offset="1" stop-color="#0d7e97"/></linearGradient>
+          <clipPath id="glass"><circle cx="200" cy="200" r="142"/></clipPath>
+        </defs>
+        <circle cx="200" cy="200" r="196" fill="url(#steel)"/>
+        <circle cx="200" cy="200" r="156" fill="#00152a"/>
+        <circle cx="200" cy="200" r="142" fill="#06385c"/>
+        <g clip-path="url(#glass)">
+          <path class="wave back" fill="#2b9dc0" d="M-200 205q50-34 100 0t100 0 100 0 100 0 100 0 100 0V400H-200Z"/>
+          <path class="wave" fill="url(#water)" d="M-200 228q50-30 100 0t100 0 100 0 100 0 100 0 100 0V400H-200Z"/>
+          <g fill="#d5f3fb" fill-opacity=".35" stroke="#d5f3fb" stroke-width="2.5">
+            <circle class="bubble" cx="140" cy="300" r="13"/><circle class="bubble b2" cx="205" cy="318" r="8"/><circle class="bubble b3" cx="258" cy="292" r="17"/><circle class="bubble b4" cx="178" cy="330" r="6"/>
+          </g>
+        </g>
+        <path d="M98 158a112 112 0 0 1 64-64" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2>Do it yourself, or leave it with us.</h2>
+      <ul>
+        <li>
+          <img src="images/coin-op.jpg" width="640" height="640" alt="Front-loading coin-operated washing machine" loading="lazy">
+          <h3>Coin-op</h3>
+          <p>Bring your laundry and run it yourself in our washers and dryers.</p>
+        </li>
+        <li>
+          <img src="images/wash-fold.jpg" width="640" height="640" alt="Stack of brightly colored folded clothes" loading="lazy">
+          <h3>Wash and fold</h3>
+          <p>Leave a bag with us. We wash it, dry it and fold it for you.</p>
+        </li>
+        <li>
+          <img src="images/dry-cleaning.jpg" width="640" height="640" alt="Row of suit jackets on hangers" loading="lazy">
+          <h3>Dry cleaning</h3>
+          <p>For suits, dresses, coats and anything else that can&rsquo;t go in the wash.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pickup" id="pickup">
+    <div class="wrap">
+      <div>
+        <h2>Can&rsquo;t make it in? We&rsquo;ll pick it up.</h2>
+        <p>Pickup and drop-off are booked through Tydii.</p>
+        <a class="button" href="https://tydii.io" target="_blank" rel="noopener">Go to Tydii</a>
+      </div>
+      <ol>
+        <li>Open <a href="https://tydii.io" target="_blank" rel="noopener">tydii.io</a></li>
+        <li>Select Shirley Ave Laundry</li>
+        <li>Schedule your pickup</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="visit" id="hours">
+    <div class="wrap">
+      <h2>Opening hours</h2>
+      <!-- Filled in from hours.js -->
+      <dl id="hours-list"><div><dt>Please call for hours</dt><dd>(781) 286-2530</dd></div></dl>
+      <div class="find">
+        <address>104 Shirley Ave<br>Revere, MA 02151</address>
+        <div class="actions">
+          <a class="button" href="https://maps.apple/p/PV6MuL5k2j8~hu" target="_blank" rel="noopener">Get directions</a>
+          <a class="text-link" href="tel:+17812862530">Call (781) 286-2530</a>
         </div>
       </div>
     </div>
@@ -116,16 +139,11 @@
 
 <footer>
   <div class="wrap">
-    <img class="flogo" src="images/logo.png" width="800" height="708" alt="Shirley Ave Laundry" loading="lazy">
-    <div class="powered">
-      <p>Powered by</p>
-      <a href="https://tydii.io" target="_blank" rel="noopener"><img src="images/tydii.png" width="360" height="303" alt="Tydii" loading="lazy"></a>
-      <p>Because your time matters.</p>
-      <a href="https://tydii.io" target="_blank" rel="noopener">tydii.io <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-    </div>
+    <p><strong>Shirley Ave Laundry</strong><br>104 Shirley Ave, Revere, MA 02151</p>
+    <a class="tydii" href="https://tydii.io" target="_blank" rel="noopener"><span>Pickup powered by</span><img src="images/tydii.png" width="360" height="303" alt="Tydii" loading="lazy"></a>
   </div>
 </footer>
-<script src="hours.js"></script>
-<script src="script.js"></script>
+<script src="hours.js?v=2"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
