@@ -18,4 +18,3 @@ The font is Figtree (SIL Open Font License), stored in `fonts/`. The map is from
 ## Before launch
 
 - Remove the `noindex` line in `index.html`
-- Replace the `github.io` address in `index.html` when a domain is chosen
