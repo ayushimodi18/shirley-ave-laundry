@@ -8,11 +8,12 @@ A plain HTML, CSS and JavaScript site hosted on GitHub Pages. There is no build 
 
 Committing to `main` updates the live site, usually within a couple of minutes.
 
-Photos are CC0 (public domain):
-[coin-op washer](https://commons.wikimedia.org/w/index.php?curid=127665415),
+Photos are CC0 or public domain:
+[washers](https://commons.wikimedia.org/w/index.php?curid=127665415),
+[loading a washer](https://www.flickr.com/photos/57873306@N00/3673052993),
 [folded clothes](https://www.rawpixel.com/image/5958360/free-public-domain-cc0-photo),
-[suits](https://www.rawpixel.com/image/5912162/image-public-domain-blue-black).
-Fonts are Gloock and Figtree (SIL Open Font License), stored in `fonts/`.
+[white shirts](https://www.rawpixel.com/image/5928099/photo-image-public-domain-shirt-minimal).
+The font is Figtree (SIL Open Font License), stored in `fonts/`. The map is from OpenStreetMap.
 
 ## Before launch
 

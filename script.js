@@ -1,3 +1,14 @@
+// Mobile menu
+const toggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector("#site-nav");
+function setMenu(open) {
+  nav.classList.toggle("open", open);
+  toggle.setAttribute("aria-expanded", String(open));
+}
+toggle.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+
 // Hours strip, today's hours and search-engine data, all built from hours.js
 function to24h(text) {
   const m = text.trim().match(/^(\d{1,2})(?::(\d{2}))?\s*(AM|PM)$/i);
@@ -24,8 +35,7 @@ if (window.BUSINESS_HOURS) {
     if (day === today) {
       cell.className = "is-today";
       const line = document.querySelector("#today");
-      line.textContent = `${day} hours: ${parts.join(" to ")}`;
-      line.hidden = false;
+      line.textContent = opens ? `Today: ${parts.join(" to ")}` : "Closed today";
     }
     cell.append(dt, dd);
     return cell;
